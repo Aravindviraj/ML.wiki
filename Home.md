@@ -9,11 +9,13 @@ Steps:
 
 3. Download the .exe installer
 
-4. Open and run the .exe installer
-
-5. Open the Anaconda Prompt and run some Python code
 
 ## 1. Visit Anaconda.com/downloads 
 Go to the following link : (https://www.anaconda.com/products/individual) 
 
 The Anaconda Downloads Page will look something like this:
+![Download page ](https://github.com/Aravindviraj/ML/blob/main/Capture1.JPG)
+
+## 2. Select Windows
+
+
